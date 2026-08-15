@@ -14,3 +14,19 @@ h1 {
 p {
   line-height: 1.6;
 }
+
+.kart-alani {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.kart {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
